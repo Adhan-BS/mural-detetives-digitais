@@ -2,11 +2,13 @@
 // Para adicionar uma nova produção: copie uma linha, troque o "id" pelo ID do arquivo
 // no Google Drive (o trecho entre /d/ e /view no link) e o "tipo" por "card" ou "video".
 // O arquivo precisa estar compartilhado como "Qualquer pessoa com o link: Leitor".
+// Se você substituir um arquivo no Drive (mesmo ID) e a miniatura não mudar,
+// acrescente ou aumente o número em "v" (ex.: v: 2, depois v: 3).
 const PRODUCOES = [
   { id: "1FriMw5RSGoBbUnhZpQ2ScQNNjK_fggAe", tipo: "card" },
   { id: "1es251skKf0a2pAD5_4y08WzoC2_5IqUA", tipo: "card" },
   { id: "1unCXVTuSblzUwcf1AWl8Sj8aaZSneJMJ", tipo: "card" },
-  { id: "12vfIv-E0XgI7m1kx7EJ8n7LOT1JHdCqr", tipo: "card" },
+  { id: "12vfIv-E0XgI7m1kx7EJ8n7LOT1JHdCqr", tipo: "card", v: 2 },
   { id: "1eeKhCqDL2YEOLWjN3Dkc35hFziEwq9Rr", tipo: "card" },
   { id: "1NCDsSV05AcX32xnSKlGw9fObK4WSvzuM", tipo: "card" },
   { id: "1cchHdkN1-S5iYL5om-iMZCrAarcDa2hv", tipo: "card" },

@@ -16,8 +16,10 @@
   let visiveis = itens;
   let aberto = -1;
 
-  const miniatura = (id) => "https://drive.google.com/thumbnail?id=" + encodeURIComponent(id) + "&sz=w600";
-  const miniaturaAlternativa = (id) => "https://lh3.googleusercontent.com/d/" + encodeURIComponent(id) + "=w600";
+  // "v" em data.js força o navegador a buscar a miniatura de novo depois de trocar o arquivo no Drive
+  const versao = (item) => item.v ? "&v=" + encodeURIComponent(item.v) : "";
+  const miniatura = (item) => "https://drive.google.com/thumbnail?id=" + encodeURIComponent(item.id) + "&sz=w600" + versao(item);
+  const miniaturaAlternativa = (item) => "https://lh3.googleusercontent.com/d/" + encodeURIComponent(item.id) + "=w600" + (item.v ? "?v=" + encodeURIComponent(item.v) : "");
   const preview = (id) => "https://drive.google.com/file/d/" + encodeURIComponent(id) + "/preview";
   const pagina = (id) => "https://drive.google.com/file/d/" + encodeURIComponent(id) + "/view";
 
@@ -33,10 +35,10 @@
     const img = document.createElement("img");
     img.loading = "lazy";
     img.alt = "";
-    img.src = miniatura(item.id);
+    img.src = miniatura(item);
     img.addEventListener("error", function tentarDeNovo() {
       img.removeEventListener("error", tentarDeNovo);
-      img.src = miniaturaAlternativa(item.id);
+      img.src = miniaturaAlternativa(item);
       img.addEventListener("error", () => {
         img.remove();
         const vazio = document.createElement("span");
