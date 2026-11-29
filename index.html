@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mural Digital · Detetives Digitais</title>
+  <meta name="description" content="Mural com as produções educativas sobre golpes digitais, fake news e IA criadas por estudantes do Ensino Médio na oficina Detetives Digitais (UNINORTE).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#inicio">Detetives <span>Digitais</span></a>
+    <nav>
+      <a href="#mural">Mural</a>
+      <a href="#pcd">P.C.D.</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">Fábrica de Software · UNINORTE</p>
+        <h1>Detetives<br><span>Digitais</span></h1>
+        <p class="pilula">IA, golpes e fake news na palma da mão.</p>
+        <p class="intro">Mural com as produções criadas pelas duplas do 1º Ano 5 da Escola Estadual Homero de Miranda Leão, em Manaus, durante a oficina de 18 de novembro de 2026. Cada card e cada vídeo traz uma dica para não cair em golpes nem espalhar desinformação.</p>
+        <ul class="numeros">
+          <li><strong>30</strong> estudantes</li>
+          <li><strong>15</strong> duplas</li>
+          <li><strong id="n-total">15</strong> produções</li>
+        </ul>
+        <a class="botao" href="#mural">Ver o mural</a>
+      </div>
+      <div class="hero-figura" aria-hidden="true">
+        <div class="cartao-detetive">
+          <svg viewBox="0 0 200 200">
+            <ellipse cx="100" cy="62" rx="62" ry="12" fill="#0f172a"/>
+            <path d="M62 62 C64 30 78 22 100 22 C122 22 136 30 138 62 Z" fill="#0f172a"/>
+            <rect x="64" y="50" width="72" height="8" fill="#f472b6"/>
+            <circle cx="100" cy="88" r="26" fill="#0f172a"/>
+            <rect x="74" y="80" width="52" height="14" rx="7" fill="#fff"/>
+            <path d="M44 180 C48 140 66 118 100 116 C134 118 152 140 156 180 Z" fill="#0f172a"/>
+            <path d="M88 118 L100 160 L112 118 Z" fill="#fff"/>
+            <path d="M97 124 L103 124 L102 150 L100 156 L98 150 Z" fill="#0f172a"/>
+          </svg>
+        </div>
+        <div class="lupa">
+          <svg viewBox="0 0 80 80"><circle cx="32" cy="32" r="20" fill="#4ade80" stroke="#0f172a" stroke-width="6"/><path d="M47 47 L70 70" stroke="#0f172a" stroke-width="10" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="mural" class="faixa clara">
+      <div class="conteudo">
+        <div class="cabecalho-secao">
+          <div>
+            <h2>Mural das produções</h2>
+            <p>Toque em uma produção para ampliar. As peças foram feitas pelos próprios estudantes, sem mostrar rostos nem dados pessoais.</p>
+          </div>
+          <div class="filtros" role="group" aria-label="Filtrar produções">
+            <button class="filtro ativo" data-filtro="todos">Todos <span></span></button>
+            <button class="filtro" data-filtro="card">Cards <span></span></button>
+            <button class="filtro" data-filtro="video">Vídeos <span></span></button>
+          </div>
+        </div>
+        <div id="grade" class="grade"></div>
+      </div>
+    </section>
+
+    <section id="pcd" class="faixa">
+      <div class="conteudo">
+        <h2>Antes de clicar ou compartilhar: P.C.D.</h2>
+        <p class="sub">O checklist que a turma aprendeu na oficina.</p>
+        <div class="pcd">
+          <article class="passo laranja">
+            <span class="letra">P</span>
+            <h3>Pare</h3>
+            <p>Mensagem com urgência, prêmio fácil ou ameaça de bloqueio? Respire. A pressa é a principal arma do golpe.</p>
+          </article>
+          <article class="passo amarelo">
+            <span class="letra">C</span>
+            <h3>Confira</h3>
+            <p>Quem enviou? O link tem letras trocadas? A notícia está em outros sites confiáveis? Ligue para a pessoa por outro canal.</p>
+          </article>
+          <article class="passo verde">
+            <span class="letra">D</span>
+            <h3>Decida</h3>
+            <p>Só clique, pague ou compartilhe depois de conferir. Na dúvida, não repasse e avise quem pode estar sendo enganado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="faixa clara">
+      <div class="conteudo sobre">
+        <div>
+          <h2>Sobre o projeto</h2>
+          <p>O <strong>Detetives Digitais</strong> é uma ação de extensão da disciplina Atividades Práticas Interdisciplinares de Extensão II, do curso de Ciência da Computação do Centro Universitário do Norte (UNINORTE). A oficina trabalhou engenharia social, golpes no celular, deepfakes e fake news com a turma do 1º Ano 5 da Escola Estadual Homero de Miranda Leão, no bairro Cidade Nova, Zona Norte de Manaus.</p>
+          <p>Este mural é o software desenvolvido pela equipe para reunir e divulgar o que os estudantes produziram, para que as dicas cheguem também às famílias e à comunidade.</p>
+          <p class="aviso"><strong>Privacidade:</strong> em respeito à LGPD (Lei nº 13.709/2018) e ao ECA (Lei nº 8.069/1990), as produções não identificam os estudantes e não exibem rostos nem dados pessoais.</p>
+        </div>
+        <div class="fichas">
+          <div class="ficha">
+            <h3>Equipe UNINORTE</h3>
+            <ul>
+              <li>Adhan Borges de Souza</li>
+              <li>Elano Barros Serrão</li>
+              <li>Grazielly Falcão Marcelino</li>
+              <li>Izabel Cristina M. dos Santos</li>
+              <li>Luigi Gabriel Lopes dos Santos</li>
+              <li>Nícolas Alegre F. Melo</li>
+            </ul>
+          </div>
+          <div class="ficha">
+            <h3>Orientação</h3>
+            <p>Profa. Dioneide Leal Sales</p>
+            <h3>Escola parceira</h3>
+            <p>E.E. Homero de Miranda Leão · Manaus/AM</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Fábrica de Software: Detetives Digitais · Ciência da Computação · UNINORTE · 2026.2</p>
+  </footer>
+
+  <div id="visor" class="visor" hidden role="dialog" aria-modal="true" aria-labelledby="visor-titulo">
+    <div class="visor-caixa">
+      <div class="visor-topo">
+        <h3 id="visor-titulo">Produção</h3>
+        <button class="fechar" id="fechar" aria-label="Fechar">×</button>
+      </div>
+      <div class="visor-midia"><iframe id="visor-frame" title="Produção dos estudantes" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+      <div class="visor-rodape">
+        <button class="navegar" id="anterior">‹ Anterior</button>
+        <a id="visor-link" href="#" target="_blank" rel="noopener">Abrir no Google Drive</a>
+        <button class="navegar" id="proximo">Próxima ›</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
